@@ -37,9 +37,11 @@ The core document is **`antarctic-ozone-hole-evidence-review.md`**. It contains:
 | **2.1–2.4 Context** | Published research on the planetary hypothesis (both sides), the wave-cancellation argument, accepted long natural cycles, and notes on statistics |
 | **3. What is still open** | The deep past, recovery timing, climate effects, the role of El Niño, undetected emissions, untested cycles, data gaps |
 | **4. Where the readings disagree** | The sceptical and mainstream interpretations side by side, and the common ground |
-| **5. Tests that could settle it** | Ten tests (T1–T10), each stating what each explanation predicts and when it can be checked |
-| **6. Corrections** | Errors and overstatements found and fixed during the analysis |
-| **7. Sources** | Data sets and papers, all public |
+| **5. Tests that could settle it** | Ten tests (T1–T10), each stating what each explanation predicts and when it can be checked, plus rules for T10 fixed in advance (5.1) |
+| **6. Update, November 2026** | Rising unregulated dichloromethane (DCM) emissions, what is (and isn't) being done, the chain of chemical substitutes, and the case for regulating by outcome |
+| **7. Update, December 2026** | The 2026 hole's real rankings; findings that cut **against** and **for** the sceptical reading (feedstock loophole, TFA deposition, satellite aluminium, agency attributions); errors in the source video; the revised T10 prediction |
+| **8. Corrections** | Errors and overstatements found and fixed during the analysis |
+| **9. Sources** | Data sets and papers, all public |
 
 ---
 
@@ -62,8 +64,8 @@ The core document is **`antarctic-ozone-hole-evidence-review.md`**. It contains:
 **The test to watch (T10):**
 
 > The ~60-year Jupiter–Saturn cycle predicts Antarctic spring ozone back to about **300 DU by around 2030**.
-> The chlorine explanation predicts only a slow rise from about **190 DU**.
-> The Halley averages for 2028–2032 will separate the two.
+> The chlorine explanation predicts only a slow rise, to about **180–210 DU**, delayed by rising DCM emissions and feedstock leaks.
+> The Halley five-year average for 2028–2032 decides it: **above 260 DU favours the cycle, below 230 DU favours chlorine**. These thresholds were fixed in advance (section 5.1) so neither side can explain the result away.
 
 ---
 
