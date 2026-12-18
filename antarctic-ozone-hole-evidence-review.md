@@ -179,13 +179,14 @@ Each test lists what the two readings predict, so the result can decide between 
 |---|---|---|---|---|
 | T1 | **Recovery tracking chlorine.** Compare the spring minimum and hole area with measured stratospheric chlorine each year. | Slow improvement in step with falling chlorine, with weather swings on top | Ozone changes independently of chlorine, e.g. recovery stalls or reverses while chlorine keeps falling | Visible through the 2030s |
 | T2 | **Planetary forward test.** The alignment index peaks again around 2060 and around 2080. | No deep holes linked to those peaks; recovery near completion | Hole deepens around those peaks (after whatever lag is specified) | 2060–2085 |
-| T3 | **A cycle model fixed in advance.** Publish the period, phase and lag now, then score them on future years. | It fails out of sample | It predicts future springs better than chance | Starting now |
+| T3 | **A cycle model fixed in advance.** Publish the period, phase and lag now, then score them on future years. Registered versions are in section 7.7. | It fails out of sample | It predicts future springs better than chance | Starting now |
 | T4 | **Add the missing cycles.** Re-run the regression with the QBO, PDO, AMO and Gleissberg-phase solar terms. | The long-term level is still unexplained | The long-term level is explained | Can be done now |
 | T5 | **Chemical fingerprint.** Watch the ratio of HCl to CFC-derived chlorine in the stratosphere. | Chlorine keeps falling along with CFCs | A deep or geological source would raise HCl without CFCs | Ongoing |
 | T6 | **Close the monitoring gaps.** Add regional stations near the uncovered areas. | Total emissions stay consistent with the worldwide measured total | Large hidden sources appear | Within years, if funded |
 | T7 | **Arctic natural experiment.** Compare loss in cold Arctic winters (1997, 2011, 2020, future) against the chlorine level at the time. | Loss scales with cold × chlorine, and weakens as chlorine falls | Loss scales with cold alone, whatever the chlorine | Each cold Arctic winter |
 | T8 | **Independent replication.** Sceptics re-analyse the raw public data (BAS, WOUDC, NOAA, NASA). | The same results come out | Errors or bias turn up | Can be done now |
 | T9 | **Clues to past ozone.** Look for indirect records of past UV and ozone (ice-core chemistry, UV-sensitive pigments in moss and sediment). | No deep spring loss before the CFC era | Evidence of earlier thinning episodes | Research question |
+| T11 | **Satellite aluminium masking.** Track Halley spring ozone against measured stratospheric chlorine through the 2030s, as re-entries rise toward about 360 t of aluminium oxide a year (section 7.7). | Slow improvement continues in step with falling chlorine | Ozone stalls or worsens while chlorine keeps falling, as the particles sink into the ozone layer | Through the 2030s |
 | T10 | **The 60-year Jupiter–Saturn cycle.** Halley spring average for 2028–2032, under the rules in 5.1. | About **180–210 DU**: slow improvement, delayed by DCM and feedstock leaks (revised 18 Dec 2026) | About **300 DU**, near the pre-hole level | By 2032 |
 
 ### 5.1 Rules for T10, fixed in advance (19 November 2026)
@@ -276,6 +277,43 @@ Polar clouds, wildfire smoke and aluminium oxide all work the same way: they giv
 
 ### 7.6 Effect on test T10
 Feedstock leaks and DCM both slow recovery, so the chlorine-side prediction for 2028–2032 moves down to about **180–210 DU**. The cycle prediction stays at about **300 DU**, and the thresholds in 5.1 (above 260 favours the cycle, below 230 favours chlorine) are unchanged. Under rule 2, the chlorine prediction gets recalculated from measured chlorine, which includes both new sources automatically.
+
+### 7.7 Interim check and registered forecasts (18 December 2026)
+
+**How the 60-year cycle is doing so far.** Refitted to Halley spring averages (Sep–Nov) for 1957–2020, the cycle with its low point in 1999 explains 67% of the record. It is already ahead of what's been measured:
+
+| Years | Cycle model | Measured |
+|---|---|---|
+| 2016–2020 average | 260 DU | **197 DU** |
+| 2024 | 295 DU | not yet in the processed record |
+| 2026 | 302 DU | 7th-largest hole in 48 years (NASA/NOAA). Halley's own value isn't in hand, but a hole that large is incompatible with near-normal ozone inside the vortex |
+
+**Can new emissions explain the gap?** Not on current numbers:
+- **Feedstock leaks and DCM.** Halley's spring average rose only about **0.27 DU a year** from 2000 to 2020. At that rate, a 7–11 year delay from feedstocks is roughly 2–3 DU, and about 5 years from DCM is 1–2 DU. Even tripled, that's under 15 DU against a gap of about 60–100 DU.
+- **Satellite aluminium.** The gap was already there in 2016–2020, before large numbers of satellites began re-entering (Starlink launches began in 2019). The particles take decades to sink into the ozone layer, and no study has yet put a size on the ozone loss. Aluminium oxide also works by activating chlorine, so masking of this kind would itself be a human-made effect on ozone.
+- **Shifting the cycle later to allow for the delay.** A delay that started after 2000 can't move the cycle's timing in earlier decades, and shifting the whole cycle breaks the fit to the past:
+
+| Cycle low point | Fit to 1957–2020 (R²) | 1957–72 (measured 318) | 1990–99 (measured 166) | 2016–20 (measured 197) | 2028–32 forecast |
+|---|---|---|---|---|---|
+| 1999 (best fit) | 0.67 | 288 | 170 | 260 | 305 |
+| 2005 (+6 years) | 0.41 | 255 | 212 | 221 | 284 |
+| 2007 (+8 years) | 0.26 | 243 | 226 | 215 | 269 |
+| 2010 (+11 years) | 0.08 | 232 | 237 | 217 | 247 |
+
+- **The hole closing each spring isn't recovery.** It closes every year when the vortex breaks up (2025 on 1 December, 2026 on 5 December, 2020 in late December).
+
+**What survives.** A larger planetary or extraplanetary system that's hard to detect is not ruled out. What the numbers rule out is the specific rescue of a 60-year cycle made late by feedstock leaks.
+
+**Registered forecasts (fair way forward).** Halley spring (Sep–Nov) five-year averages, scored under the rules in section 5.1. Entered 18 December 2026; not to be revised after entry.
+
+| ID | Hypothesis | 2028–2032 | 2036–2040 | Notes |
+|---|---|---|---|---|
+| **F1** | 60-year Jupiter–Saturn cycle, low point 1999 (best fit) | **305 DU** | 276 DU | The original T10 forecast |
+| **F2** | Same cycle shifted +6 years (low point 2005), allowing for the feedstock delay | **284 DU** | **290 DU** | Fits the past worse (R² 0.41), but still makes a clear forecast |
+| **F3** | Chlorine explanation, updated for DCM and feedstock leaks | **180–210 DU** | about 190–220 DU | Gets recalculated from measured stratospheric chlorine (rule 2) |
+| **F4** | Satellite aluminium masking (T11) | — | Stall or decline while chlorine falls | Has to come with a number for the ozone loss in DU before 2030 (rule 4) |
+
+How they're scored: above 260 DU supports F1 or F2, whichever is closer. Below 230 DU supports F3. Between 230 and 260 is unresolved. F4 is judged on the 2030s trend measured against chlorine, not on a single average.
 
 ## 8. Corrections made during the discussion
 
