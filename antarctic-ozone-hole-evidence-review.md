@@ -1,6 +1,6 @@
 # The Antarctic Ozone Hole: What's Established, What's Open, and How to Settle It
 
-*Written up from a long discussion, 9 November 2026. It sets out the evidence, the open questions, the disagreements, and the tests that could resolve them.*
+*Written up from a long discussion, 9 November 2026; updated 19 November and 18 December 2026. It sets out the evidence, the open questions, the disagreements, and the tests that could resolve them.*
 
 ---
 
@@ -134,6 +134,11 @@ The spring loss shows up in methods that work on different physics and have diff
 6. **Untested cycles.** The QBO, PDO, AMO and longer solar cycles (Gleissberg about 80–100 years, de Vries about 200 years) were not included in this discussion's test.
 7. **Data gaps and quality.** Halley was unstaffed in winter from 2017 (ice-shelf cracks). Its automated Dobson differs measurably from the earlier manual one, and 2017–2019 are partly satellite-filled. No sunlit Dobson readings exist in June–July, and moon readings are sparse.
 8. **After-effects of eruptions.** For example, the water vapour from Hunga Tonga in 2022.
+9. **Unregulated short-lived chlorine.** Dichloromethane (DCM) is not controlled by the Montreal Protocol, and its emissions are rising fast (section 6). Monsoon winds carry more of it into the stratosphere than was once assumed.
+10. **Ozone loss without chlorine or bromine.** Nitrous oxide (now thought to be the largest ozone-depleting emission, and also uncontrolled), extra stratospheric water vapour (including possible leaks from a hydrogen economy) and iodine compounds can all destroy ozone. A rule framed around chlorine and bromine misses them.
+11. **Designer and substitute compounds.** New molecules can sit outside any list, and some approved substitutes produce trifluoroacetic acid (TFA), a persistent "forever chemical".
+12. **The feedstock exemption.** The treaty itself exempts ozone-depleting chemicals used as raw materials. Their leakage is now estimated at about seven times what was assumed (section 7.3).
+13. **Particles from human activity that activate chlorine.** Wildfire smoke and aluminium oxide from burnt-up satellites can do what polar clouds do: give chlorine a surface to become active on. How much ozone loss these add in future hasn't been worked out.
 
 ---
 
@@ -144,6 +149,9 @@ The spring loss shows up in methods that work on different physics and have diff
 - The theory has steered how the data is read ("the tail wagging the dog"). A problem was declared, a remedy imposed, and a falling number then credited to the remedy, while spring thinning continues and large holes still occur.
 - Monitoring is patchy, illegal emissions are likely, and chaos and black-swan events limit what can be predicted.
 - Policy moved fast (the Vienna Convention in 1985, the Montreal Protocol in 1987) and was political.
+- Regulation has been escaped and bypassed repeatedly: illegal CFC-11, legal substitutes such as DCM, and designer compounds. After 40 years the hole is still there for anyone to see, so the treaty's effectiveness is open to question.
+- Bans should be judged by outcome, not by naming chemicals. "If you beat me to death with a feather, it's still murder; we don't ban the feather." The aim should be not to worsen ozone damage, whatever the compound.
+- There's a risk of an Earth-bound Russell's teapot: both sides can explain away any future result (masking by new emissions on one side, slow recovery on the other) unless the tests are fixed in advance.
 
 **The mainstream reading (Claude's position):**
 - The case for chlorine doesn't rest on the length of the record. It rests on a measured chain: production → surface air → stratospheric chlorine → activated ClO → ozone loss, with each link measured in the right order.
@@ -158,6 +166,8 @@ The spring loss shows up in methods that work on different physics and have diff
 - Single years are unpredictable.
 - Media coverage has exaggerated at times.
 - The question has to be settled by future measurement, not by authority.
+- Regulating by chemical list invites workarounds. Regulating by outcome, with the burden of proof on the manufacturer before sale, would close more of the gaps.
+- Fines and enforcement under the Protocol are weak. It relies on reporting and diplomatic pressure, which can be avoided.
 
 ---
 
@@ -175,12 +185,99 @@ Each test lists what the two readings predict, so the result can decide between 
 | T6 | **Close the monitoring gaps.** Add regional stations near the uncovered areas. | Total emissions stay consistent with the worldwide measured total | Large hidden sources appear | Within years, if funded |
 | T7 | **Arctic natural experiment.** Compare loss in cold Arctic winters (1997, 2011, 2020, future) against the chlorine level at the time. | Loss scales with cold × chlorine, and weakens as chlorine falls | Loss scales with cold alone, whatever the chlorine | Each cold Arctic winter |
 | T8 | **Independent replication.** Sceptics re-analyse the raw public data (BAS, WOUDC, NOAA, NASA). | The same results come out | Errors or bias turn up | Can be done now |
-| T10 | **The 60-year Jupiter–Saturn cycle.** Halley spring average for 2028–2032. | About 190–220 DU, slow improvement | About 300 DU, near the pre-hole level | By 2032 |
 | T9 | **Clues to past ozone.** Look for indirect records of past UV and ozone (ice-core chemistry, UV-sensitive pigments in moss and sediment). | No deep spring loss before the CFC era | Evidence of earlier thinning episodes | Research question |
+| T10 | **The 60-year Jupiter–Saturn cycle.** Halley spring average for 2028–2032, under the rules in 5.1. | About **180–210 DU**: slow improvement, delayed by DCM and feedstock leaks (revised 18 Dec 2026) | About **300 DU**, near the pre-hole level | By 2032 |
+
+### 5.1 Rules for T10, fixed in advance (19 November 2026)
+
+New emissions such as DCM, nitrous oxide or unlisted compounds can only push ozone **down**. That makes T10 lopsided:
+- a **high** result (around 300 DU) would count even more strongly for the cycle, because it rose despite extra pollution;
+- a **low** result could be blamed on the new emissions hiding the cycle (the cancellation argument).
+
+To stop either side explaining away the result, the following are fixed now:
+
+1. **Use the five-year average** (Sep–Nov springs 2028–2032), so El Niño or the vortex in a single year can't decide it.
+2. **Update the chlorine side with measured chlorine.** Its prediction gets recalculated using the stratospheric chlorine actually measured, including what DCM adds, so it can't plead extra pollution either.
+3. **Set the thresholds:** a five-year average **above 260 DU favours the cycle**, **below 230 DU favours chlorine**, and **230–260 is unresolved**.
+4. **Masking claims must be numbers.** Anyone arguing the cycle was hidden by new emissions has to state now how many DU those emissions would remove, so it can be checked against measured chlorine instead of argued afterwards.
+5. **Record these rules publicly before 2028**, for example in the project's GitHub history, so nobody can move the goalposts later.
 
 ---
 
-## 6. Corrections made during the discussion
+## 6. Update, November 2026: the hydra problem
+
+### 6.1 Rising dichloromethane (DCM) emissions from China
+- A study led by Xuekun Fang (Zhejiang University) analysed **over 15,000 air samples from 8 stations** across China. It found DCM emissions rose from **657,000 t in 2021 to 931,000 t in 2024** (+30%), which is **about 70% of the world total**, up from about 30% in 2011 (Chemistry World, Nov 2026).
+- Earlier work (An et al. 2021, *Nature Communications*) found China's emissions grew from 231 to 628 Gg/yr between 2011 and 2019. It estimated that global DCM emissions held at 2019 levels would **delay Antarctic recovery by about 5 years**.
+- DCM lasts **about six months** and is **not controlled by the Montreal Protocol**. In monsoon regions of South and East Asia, more of it reaches the stratosphere before it breaks down.
+- A 2026 *Nature Communications* paper projects that China's DCM emissions, weighted by ozone damage, would exceed its emissions from all regulated HCFCs every year from 2024 onwards.
+
+### 6.2 What is being done
+- **Montreal Protocol:** only information-gathering so far. Decisions in 2023 and 2024 asked the expert panels to report on short-lived substances and their alternatives in the 2026 assessments. The proposals came from Australia, Canada, Switzerland, the US and the EU. Many developing countries have questioned whether these substances fall under the Protocol at all. No DCM decision was found from MOP-38 (Kigali, Nov 2026).
+- **China:** DCM is on the 2023 *List of Key Controlled New Pollutants*. The reported restriction is a ban on its use in cosmetics, a minor, health-driven measure. Shandong's 2025 provincial list added no new measures. Emissions kept rising regardless.
+- **US:** the EPA banned all consumer uses and most industrial uses of methylene chloride (DCM) in 2024, for worker health rather than ozone.
+
+### 6.3 The substitution chain
+- DCM was itself an approved replacement (EPA SNAP, 1994) for banned ozone-depleting solvents.
+- Today's replacements for DCM include dibasic esters, NMP, benzyl alcohol, water-based cleaners and ethyl acetate. These contain no chlorine, so they don't harm ozone, but some carry health risks (NMP).
+- Fluorinated replacements (HFOs and HCFOs) have almost no ozone impact, but several break down into **TFA**, a persistent forever chemical. A 2026 Bristol study found TFA deposition from HFO-1234yf can be up to 3.6 times that from the HFC-134a it replaced, across parts of Europe.
+- The pattern runs CFCs → HFCs (climate damage, hence the Kigali Amendment of 2016) → HFOs (TFA), with chlorinated solvents like DCM slipping through as legal substitutes. Each fix addresses the harm the rules name and can create one they don't.
+
+### 6.4 Regulating by outcome
+- **Designer drugs as precedent:** the US Federal Analogue Act (1986) covers chemicals "substantially similar" to banned drugs. The UK Psychoactive Substances Act (2016) bans substances by their effect, with no list.
+- **An ozone version:** a duty not to worsen ozone damage, whatever the compound, with the maker required to show safety before sale ("no data, no market") and liability when monitoring traces an emission back.
+- **Why the outcome itself has to be watched:** a test based on chemistry can't foresee every molecule, and limiting it to chlorine and bromine misses nitrogen, hydrogen and iodine. The backstop that needs no prediction is measuring the outcome: ozone, and the full set of ozone-destroying compounds of chlorine, bromine, nitrogen, hydrogen and iodine. Damage beyond what known sources explain points to something new, whatever it's made of.
+- **Detecting unknowns:** measurements of total stratospheric chlorine catch any source. Screening for unexpected compounds found four ozone-depleting gases nobody had been tracking in 2014 (CFC-112, CFC-112a, CFC-113a, HCFC-133a).
+
+### 6.5 Is the treaty working?
+- **Against its listed targets:** largely yes. Production of the named CFCs collapsed, and measured stratospheric chlorine has been falling since about 2000.
+- **Against the outcome:** not yet. The hole still forms every spring, it's been bypassed by illegal production and legal substitutes, and enforcement is weak. Recovery depends on long CFC lifetimes as well as on the treaty, so a fair verdict on the outcome has to wait for the tests in section 5.
+
+## 7. Update, December 2026: new findings, for and against
+
+*Added after reviewing a video summary of recent research (December 2026). Every claim was checked against the original study or agency. Points where the video was wrong are listed in 7.5. This section is meant to hold findings that cut against the sceptical reading as well as ones that support it.*
+
+### 7.1 What the 2026 hole actually measured
+Rankings depend on the measure and the agency:
+
+| Source | Measure | 2026 result |
+|---|---|---|
+| NASA/NOAA | Seasonal average (7 Sep–13 Oct) | **7th largest in 48 years**, about 25 million km²; single-day peak 27.1 million km² on 18 Sep |
+| ESA (Sentinel-5P) | Area by 20 Sep | **27.3 million km²**, about 31% above the 20-year average |
+| Copernicus (CAMS) | Maximum area | **27.44 million km², 3rd largest** since 1979; closed abruptly on 5 Dec |
+
+- The 2025 hole was ranked "5th smallest since 1992". On the full satellite record from 1979 it was **14th smallest in 46 years**. Choosing the start year changes the headline.
+- NASA reported that the 2026 hole was **not as deep** as other large holes on record.
+
+### 7.2 Findings that cut against the sceptical reading
+- **Large but shallow.** A wide hole with ordinary depth fits a strong, cold vortex acting on less chlorine than in the 2000s. Neither a weather-only nor a cycle-only explanation predicted that combination.
+- **Agencies attribute the swing to dynamics.** NOAA pointed to unusually weak planetary waves in August and September. The WMO says year-to-year changes are strongly influenced by atmospheric dynamics, and Copernicus says 2026 doesn't represent a setback in recovery. The 2025-to-2026 swing fits the two-layer picture already in this review (weather on top of the trend) without needing a new cause.
+- **NASA's counterfactual.** NASA estimates the 2026 hole would have been 1–2 million square miles (about 3.5 million km²) larger with ozone-depleting substances at their 2000 peak. That's a model estimate, not a measurement, but it's a specific claim tied to chlorine.
+- **The monitoring network did its job again.** Feedstock leakage was found because the AGAGE network measured more ozone-depleting substances in the air than reported emissions explained. That counts against the idea that nobody can see what's happening, at least for compounds that are being looked for.
+- **New chlorine sources delay recovery, as the chlorine model predicts.** The feedstock and DCM studies both project slower recovery from extra chlorine. That's the chlorine explanation behaving as a working, predictive model. A natural-cycle explanation would need to show the recovery timing doesn't track these emissions (tests T1 and T10).
+- **Satellite aluminium hasn't done anything yet.** The study estimates particle amounts, not ozone loss. Its authors say they did not calculate how much ozone would be depleted, and the particles may take decades or longer to settle into the ozone layer. It's a future risk, not evidence about the current hole.
+- **The El Niño link is weak.** The video tied the 2026 hole to the very strong El Niño, but El Niño usually *weakens* the vortex. That surprise is open question 4. It doesn't support either reading.
+
+### 7.3 Findings that support the sceptical reading
+- **The feedstock loophole is written into the treaty.** Reimann et al. (*Nature Communications*, 2026) found that feedstock leakage is typically **3.6% of production, not the 0.5% assumed** when the exemption was granted, and that feedstock production has been rising, not falling. Without further measures, this could delay mid-latitude ozone recovery by **7 (6–11) years**. Susan Solomon calls feedstocks "a bug in the system". At MOP-38 in November 2026, **parties postponed decisions on feedstocks**.
+- **The substitution chain has a measured cost.** A Lancaster-led study (*Geophysical Research Letters*, 2026) estimates that CFC replacements and some anaesthetics deposited about **335,500 t of TFA between 2000 and 2022**, and that almost all of the TFA found in the Arctic comes from them. Yearly TFA production could peak anywhere between 2025 and 2100.
+- **Activators outside the chemical lists.** Satellites burning up on re-entry released about **17 t of aluminium oxide nanoparticles in 2022**, projected to reach **about 360 t a year** once planned constellations are deployed (Ferreira et al., GRL 2024). The particles help chlorine destroy ozone without being consumed. They contain no chlorine or bromine and appear on no chemical list, which is the clearest real case so far for regulating by outcome (section 6.4).
+- **Rankings are framed selectively.** "5th smallest since 1992" against "14th smallest since 1979" shows that how results are reported depends on choices the reader rarely sees, which echoes the "tail wagging the dog" concern.
+
+### 7.4 Particles and surfaces: a common thread
+Polar clouds, wildfire smoke and aluminium oxide all work the same way: they give chlorine a surface on which it becomes active. Published MIT work found that smoke from the 2019–2020 Australian fires reduced southern mid-latitude ozone by a few percent through this route. The effect of the 2022 Hunga Tonga eruption on later holes is still debated. This is in line with the user's earlier idea that condensation and particles play a bigger role than first described. It also shows that the particles mostly need chlorine to act on.
+
+### 7.5 Errors in the source video
+- "Largest by area in modern history": it was **3rd to 7th**, depending on measure and agency.
+- The feedstock lead author is **Stefan Reimann** (Empa), not "Ryman".
+- The figures of a **163% production rise, 4.3% maximum leakage and a fix "within one year"** could not be confirmed in the published sources.
+- The claim that scientists predicted "no ozone layer by the early 2000s" is garbled. Modelling of a world without the Protocol projected severe losses later in the century, not by the 2000s.
+- The El Niño explanation for 2026 is presented as likely, but it goes against the usual pattern (7.2).
+
+### 7.6 Effect on test T10
+Feedstock leaks and DCM both slow recovery, so the chlorine-side prediction for 2028–2032 moves down to about **180–210 DU**. The cycle prediction stays at about **300 DU**, and the thresholds in 5.1 (above 260 favours the cycle, below 230 favours chlorine) are unchanged. Under rule 2, the chlorine prediction gets recalculated from measured chlorine, which includes both new sources automatically.
+
+## 8. Corrections made during the discussion
 
 - "Nature doesn't produce CFCs" was **too absolute**. Volcanoes emit trace CFC-11, about 9 t a year.
 - Argon-37 **does form in rock** (neutrons hitting calcium-40), not only in air.
@@ -194,7 +291,33 @@ Each test lists what the two readings predict, so the result can decide between 
 
 ---
 
-## 7. Data and sources
+## 9. Data and sources
+
+**Added December 2026:**
+- WMO, *Unusually large 2026 Antarctic ozone hole closes* (14 Dec 2026): https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes
+- NOAA/NASA 2026 ozone hole measurements: https://www.usharbors.com/2026/11/noaa-nasa-release-measurements-of-2026-ozone-hole/
+- ESA figures and the 2025 ranking basis: https://spacedaily.com/antarctic-ozone-hole-2026-polar-vortex-recovery/
+- NASA/NOAA 2025 ozone hole: https://science.nasa.gov/earth/nasa-noaa-2025-ozone-hole-update/
+- Reimann et al. 2026, *Continuing industrial emissions are delaying the recovery of the stratospheric ozone layer*, Nature Communications 17, 3190: https://ozone.unep.org/sites/default/files/resources/2026_Nature-Comm_Reimann-et-al_feedstock_emisisons.pdf
+- MIT News, *A regulatory loophole could delay ozone recovery by years*: https://news.mit.edu/2026/regulatory-loophole-could-delay-ozone-recovery-0416
+- MOP-38 summary (ENB): https://enb.iisd.org/montreal-protocol-meeting-parties-ozone-mop38-summary
+- Hart et al. 2026, *Growth in production and environmental deposition of TFA due to long-lived CFC replacements and anaesthetics*, GRL: https://www.lancaster.ac.uk/news/cfc-replacements-behind-hundreds-of-thousands-of-tonnes-of-global-forever-chemical-pollution
+- Ferreira et al. 2024, *Potential ozone depletion from satellite demise during atmospheric reentry*, GRL: https://doaj.org/article/aaecbc3158d24d57ad117fc9a58fba9c
+- AGU press release on satellite aluminium oxide: https://news.agu.org/press-release/satellite-megaconstellations-burn-deplete-ozone/
+
+**Added November 2026:**
+- Chemistry World, *China's dichloromethane emissions are rising and could slow the ozone layer's recovery*: https://www.chemistryworld.com/news/chinas-dichloromethane-emissions-are-rising-and-could-slow-the-ozone-layers-recovery/4024537.article
+- An et al. 2021, *Rapid increase in dichloromethane emissions from China*: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8671471/
+- *Chlorinated VSLSs surpass HCFCs in CFC-11-equivalent emissions in China* (Nature Communications, 2026): https://www.nature.com/articles/s41467-026-75080-y
+- Montreal Protocol Decision XXXVI/4 on very short-lived substances: https://ozone.unep.org/treaties/montreal-protocol/meetings/thirty-sixth-meeting-parties/decisions/decision-xxxvi4-additional-information-very-short-lived-substances
+- MOP-35 draft decision on short-lived substances (Australia, Canada, Switzerland, US): https://ozone.unep.org/system/files/documents/MOP-35-3E.pdf
+- MOP-38 outcome: https://ieu-monitoring.com/editorial/ozone-unep-announces-695m-agreement-to-support-montreal-protocol-implementation/1254564
+- China 2023 List of New Pollutants for Priority Management: https://en.reach24h.com/news/industry-news/chemical/china-issues-first-list-of-new-pollutants-for-priority-management-2023
+- EPA methylene chloride rule (2024): https://jdsupra.com/legalnews/epa-issues-final-methylene-chloride-3982225
+- EPA SNAP solvent substitutes: https://www.epa.gov/node/96247
+- University of Bristol, HFO-1234yf and TFA (2026): https://www.bristol.ac.uk/news/2026/july/replacement-climate-friendly-car-.html
+
+**Original sources:**
 
 - NASA Earth Observatory, *Ozone Hole Reaches Its 2026 Maximum*: https://science.nasa.gov/earth/earth-observatory/ozone-hole-reaches-its-2026-maximum/
 - NASA/NOAA, *2026 Antarctic Ozone Hole*: https://science.nasa.gov/earth/2026-ozone-hole/
