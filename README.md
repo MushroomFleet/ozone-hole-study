@@ -37,9 +37,9 @@ The core document is **`antarctic-ozone-hole-evidence-review.md`**. It contains:
 | **2.1–2.4 Context** | Published research on the planetary hypothesis (both sides), the wave-cancellation argument, accepted long natural cycles, and notes on statistics |
 | **3. What is still open** | The deep past, recovery timing, climate effects, the role of El Niño, undetected emissions, untested cycles, data gaps |
 | **4. Where the readings disagree** | The sceptical and mainstream interpretations side by side, and the common ground |
-| **5. Tests that could settle it** | Ten tests (T1–T10), each stating what each explanation predicts and when it can be checked, plus rules for T10 fixed in advance (5.1) |
+| **5. Tests that could settle it** | Eleven tests (T1–T11), each stating what each explanation predicts and when it can be checked, plus rules for T10 fixed in advance (5.1) |
 | **6. Update, November 2026** | Rising unregulated dichloromethane (DCM) emissions, what is (and isn't) being done, the chain of chemical substitutes, and the case for regulating by outcome |
-| **7. Update, December 2026** | The 2026 hole's real rankings; findings that cut **against** and **for** the sceptical reading (feedstock loophole, TFA deposition, satellite aluminium, agency attributions); errors in the source video; the revised T10 prediction |
+| **7. Update, December 2026** | The 2026 hole's real rankings; findings that cut **against** and **for** the sceptical reading (feedstock loophole, TFA deposition, satellite aluminium, agency attributions); errors in the source video; an interim check of the cycle model; **registered forecasts F1–F4** |
 | **8. Corrections** | Errors and overstatements found and fixed during the analysis |
 | **9. Sources** | Data sets and papers, all public |
 
@@ -61,11 +61,17 @@ The core document is **`antarctic-ozone-hole-evidence-review.md`**. It contains:
 | All planets on the same side of the sun | r = −0.45 | strong before 2000, fails after |
 | **59.6-year cycle (three Jupiter–Saturn conjunctions)** | **67%** | strongest single signal; only about one cycle fits in the record |
 
-**The test to watch (T10):**
+**Registered forecasts (entered 18 December 2026; section 7.7 of the review):**
 
-> The ~60-year Jupiter–Saturn cycle predicts Antarctic spring ozone back to about **300 DU by around 2030**.
-> The chlorine explanation predicts only a slow rise, to about **180–210 DU**, delayed by rising DCM emissions and feedstock leaks.
-> The Halley five-year average for 2028–2032 decides it: **above 260 DU favours the cycle, below 230 DU favours chlorine**. These thresholds were fixed in advance (section 5.1) so neither side can explain the result away.
+| ID | Hypothesis | Halley spring average, 2028–2032 |
+|---|---|---|
+| F1 | ~60-year Jupiter–Saturn cycle, low point 1999 | **305 DU** |
+| F2 | Same cycle, shifted +6 years for the feedstock delay | **284 DU** (290 DU in 2036–2040) |
+| F3 | Chlorine explanation, including DCM and feedstock leaks | **180–210 DU** |
+| F4 | Satellite aluminium masking | Ozone stalls or worsens in the 2030s while chlorine falls |
+
+> Scoring is fixed in advance: a five-year average **above 260 DU favours the cycle**, **below 230 DU favours chlorine**, and anything in between is unresolved.
+> An interim check found the 60-year cycle already running ahead of measurements (260 forecast against 197 measured for 2016–2020). Both cycle versions are kept on the record so that future springs can decide.
 
 ---
 
